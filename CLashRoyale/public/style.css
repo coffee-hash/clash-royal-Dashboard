@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+
+    /* Replace this with your local image file name */
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.45)
+    ), url("bg.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 30px;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+
+.container h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.container p {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #f2f2f2;
+}
+
+form {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+input {
+    flex: 1;
+    padding: 13px 15px;
+
+    border: none;
+    outline: none;
+    border-radius: 10px;
+
+    font-size: 15px;
+}
+
+input::placeholder {
+    color: #777;
+}
+
+button {
+    padding: 13px 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: #ffb703;
+    color: #1d1d1d;
+
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background-color: #fb8500;
+    transform: translateY(-2px);
+}
+
+.result {
+    margin-top: 25px;
+    padding: 15px;
+
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 12px;
+
+    min-height: 50px;
+}
+
+/* For small screens */
+@media (max-width: 550px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        padding: 22px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
